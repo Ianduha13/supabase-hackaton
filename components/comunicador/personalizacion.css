@@ -1,0 +1,9 @@
+.com-ajuste-listado { padding-block-start: 12px; }
+.com-ajuste-picto { display: flex; align-items: center; gap: 10px; }
+.com-ajuste-picto img, .com-ajuste-picto .com-inicial {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: white;
+}
