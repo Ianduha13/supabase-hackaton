@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.secrets/
+supabase/.temp/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
